@@ -2,7 +2,7 @@
 
 **`Beginner Developer`**
 
-Me chamo Vítor Hugo Penteado, tenho 20 anos e sou natural de São Paulo. Concluí o ensino médio na Etec de Hortolândia, com o curso técnico em Administração. Atualmente, estou cursando Engenharia de Software na Anhanguera. Sou fascinado por técnologia e atualmente sou Supervisor em uma empresa de Telecom "[Desktop](https://www.instagram.com/desktop?obrf=MWNxcDJianQ4OGs2bQ==)". Meu Instagram "[Vitor.pdar](https://www.instagram.com/vitor.pdar?vrfl=MTFyaGxidmJkb2p3Yw==)".
+Me chamo Vítor Hugo Penteado, tenho 20 anos e sou natural de São Paulo. Concluí o ensino médio na Etec de Hortolândia, com o curso técnico em Administração. Atualmente, estou cursando Engenharia de Software na Anhanguera. Sou fascinado por técnologia e atualmente sou Supervisor em uma empresa de Telecom "[Desktop](https://www.instagram.com/desktop?obrf=MWNxcDJianQ4OGs2bQ==)".
 
 <p align="left">
     </a>
@@ -20,6 +20,20 @@ Me chamo Vítor Hugo Penteado, tenho 20 anos e sou natural de São Paulo. Conclu
             src="https://custom-icon-badges.demolab.com/github/followers/VitorPenteado?color=236ad3&labelColor=1155ba&style=for-the-badge&logo=github&label=Seguidores&logoColor=white"
         />
     </a>
+    <a href="https://www.instagram.com/vitor.pdar">
+    <img
+        alt="Instagram"
+        title="Meu Instagram"
+        src="https://custom-icon-badges.demolab.com/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white"
+    />
+</a>
+<a href="https://www.linkedin.com/in/v%C3%ADtor-hugo-5b3196319">
+    <img
+        alt="LinkedIn"
+        title="Meu LinkedIn"
+        src="https://custom-icon-badges.demolab.com/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"
+    />
+</a>
 </p>
 
 ---
