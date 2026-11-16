@@ -5,12 +5,11 @@
 Me chamo Vítor Hugo Penteado, tenho 20 anos e sou natural de São Paulo. Concluí o ensino médio na Etec de Hortolândia, com o curso técnico em Administração. Atualmente, estou cursando Engenharia de Software na Anhanguera. Sou fascinado por técnologia e atualmente sou Supervisor em uma empresa de Telecom "[Desktop](https://www.instagram.com/desktop?obrf=MWNxcDJianQ4OGs2bQ==)". Meu Instagram "[Vitor.pdar](https://www.instagram.com/vitor.pdar?vrfl=MTFyaGxidmJkb2p3Yw==)".
 
 <p align="left">
-    </a>
     <a href="https://github.com/VitorPenteado?tab=repositories&sort=stargazers">
-        <img 
-            alt="Total de estrelas" 
-            title="Total de estrelas GitHub" 
-            src="https://custom-icon-badges.demolab.com/github/stars/VitorPenteado?color=55960c&style=for-the-badge&labelColor=488207&logo=star&label=estrelas"
+        <img
+            alt="Total de estrelas"
+            title="Total de estrelas GitHub"
+            src="https://github-readme-stats.vercel.app/api?username=VitorPenteado&show_icons=true&hide=commits,prs,issues,contribs&hide_title=true&hide_border=true&bg_color=488207&text_color=ffffff&icon_color=ffffff&card_width=200"
         />
     </a>
     <a href="https://github.com/VitorPenteado?tab=followers">
