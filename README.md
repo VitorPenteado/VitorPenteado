@@ -20,13 +20,6 @@ Me chamo Vítor Hugo Penteado, tenho 20 anos e sou natural de São Paulo. Conclu
             src="https://custom-icon-badges.demolab.com/github/followers/VitorPenteado?color=236ad3&labelColor=1155ba&style=for-the-badge&logo=github&label=Seguidores&logoColor=white"
         />
     </a>
-    <a href="https://www.instagram.com/vitor.pdar">
-    <img
-        alt="Instagram"
-        title="Meu Instagram"
-        src="https://custom-icon-badges.demolab.com/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white"
-    />
-</a>
 <a href="https://www.linkedin.com/in/v%C3%ADtor-hugo-5b3196319">
     <img
         alt="LinkedIn"
