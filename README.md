@@ -2,7 +2,7 @@
 
 **`Beginner Developer`**
 
-Me chamo Vítor Hugo Penteado, tenho 20 anos e sou natural de São Paulo. Concluí o ensino médio na Etec de Hortolândia, com o curso técnico em Administração. Atualmente, estou cursando Engenharia de Software na Anhanguera. Sou fascinado por técnologia e atualmente sou Supervisor em uma empresa de Telecom "[Desktop](https://www.instagram.com/desktop?obrf=MWNxcDJianQ4OGs2bQ==)".
+Me chamo Vítor Hugo Penteado, tenho 20 anos e sou natural de São Paulo. Concluí o ensino médio na Etec de Hortolândia, com o curso técnico em Administração. Atualmente, estou cursando Engenharia de Software na Anhanguera. Sou fascinado por técnologia e atualmente sou Supervisor em uma empresa de Telecom "[Desktop](https://www.linkedin.com/company/desktopinternet/posts/?feedView=all)".
 
 <p align="left">
     </a>
